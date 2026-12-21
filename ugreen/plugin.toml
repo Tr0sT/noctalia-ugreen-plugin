@@ -1,0 +1,25 @@
+id = "tr0st/ugreen"
+name = "UGREEN Studio Max5s"
+version = "0.1.0"
+plugin_api = 60
+author = "tr0st"
+license = "GPL-3.0-only"
+icon = "headphones"
+description = "Studio Max5s battery, noise control, equalizer, sound and button settings over Bluetooth."
+tags = ["audio", "bluetooth", "headphones"]
+dependencies = ["python3", "python3-cryptography", "busctl", "pactl", "bluetoothctl"]
+
+[[widget]]
+id = "bar"
+entry = "widget.luau"
+
+[[service]]
+id = "monitor"
+entry = "service.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 466
+height = 568
+placement = "attached"
